@@ -1,0 +1,283 @@
+
+
+.container{
+      background-color: rgb(29, 28, 28);
+      border: 1px solid red;
+      color: white;
+}
+#img-1{
+    width: 400px;
+    height:200px ;
+   
+}
+.head{
+    display: flex;
+    padding: 10px 10px;
+    align-items: center;
+}
+.conten{
+    border: 3px solid black;
+}
+.logo{
+    display: flex;
+    gap: 5px;
+   
+}
+.logo b{
+    font-size: 20px;
+}
+.nav{
+    margin-left: auto;
+    gap: 30px;
+    display: flex;
+    
+}
+.nav a{
+   text-decoration: none; 
+}
+.nav button{
+    color: white;
+    background-color: black;
+    padding: 5px 5px;
+   
+}
+.title{
+    text-align: center;
+    padding: 20px 10px;
+}
+#hightlight{
+    color: blue;
+}
+#get-button{
+    background-color: blue;
+    
+}
+#get-button-2{
+    background-color: black;
+    
+}
+[id^=get-button]{
+    color: white;
+    padding: 5px 5px;
+    margin-left: 30px;
+}
+#img-1{
+    display: block;
+    margin: 0 auto;
+}
+.letus{
+    text-align: center;
+    font-size: 18px;
+}
+.business{
+    display: flex;
+    gap: 10px;
+}
+[class^=car]{
+    width: calc(34% - 10px );
+    color: white;
+    padding: 5px 5px;
+    margin: 0 20px;
+}
+[class^=car i ] {
+    text-align: center;
+}
+.car-1{
+    background-color: orange;
+}
+.car-2{
+    background-color: blueviolet;
+}
+.car-3{
+    background-color: rgb(82, 82, 240);
+}
+.choose{
+   background-color: black;
+   color: white;
+   margin: 0 20px;
+   height: 250px;
+   position: relative;
+   border: 2px solid red;
+   
+    
+}
+
+[class^=chos-]{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    
+}
+.choose-text{
+    position: absolute;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    inset: 0;  
+}
+.chos-1{
+    top: 20px;
+    left: 70px;
+}
+.chos-2{
+    bottom: 70px;
+    left: 40px;
+}
+.chos-3{
+    bottom: 10px;
+    left: 100px; 
+}
+.chos-4{
+    top: 20px;
+    right: 70px;
+}
+.chos-5{
+   bottom: 70px;
+   right: 40px;
+}
+.chos-6{
+    bottom: 10px;
+    right:100px; 
+}
+.chos-7{
+    bottom: 10px;
+    right: 200px;
+}
+.line{
+    width: 100%;
+    height: 2px;
+    background-color: antiquewhite;
+    margin: 40px 0px;
+    padding: 0 20px;
+}
+.featured{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   border: 2px solid;
+   padding: 0 20px;
+
+}
+.featured-text{
+    text-align: center;
+}
+
+[class^=deve-img-]{
+    width: 200px;
+    height: 200px;
+   
+}  
+.develop-logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.develop-logo img{
+    width: 30px;
+    height: 30px;
+}
+
+[class^=developers-]{
+    position: relative;
+    
+    width: calc(25% - 20px );
+}
+
+
+[class^=develop-text-]{
+    position: absolute;
+    bottom: 0;
+    border: 1px solid red;
+   
+    color: white;
+   
+}
+.get{
+   text-align: center;
+  
+}
+.get button{
+     color: white;
+   background-color: blue;
+   padding: 5px 5px;
+   margin: 20px 0;  
+}
+
+.mess-head{
+    text-align: center;
+}
+.mess-from{
+   display: flex;
+   flex-wrap: wrap;
+   
+   border: 1px solid black;
+   gap: 10px;
+   margin: 0 20px;
+   padding: 0 20px;
+   
+}
+.mess-1{
+    width:calc(34% - 20px );
+    border: 1px solid red;
+    background-color: rgb(59, 54, 54);
+    color: white;
+    
+   
+
+}
+.mess-last img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.mess-last{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.enjoy img{
+    width: 800px;
+    height: 300px; 
+    
+}
+.enjoy-conten{
+    width: 800px;
+    height: 300px;
+   display: block;
+   margin: 20px auto;
+    border: 1px solid red;
+    position: relative;
+}
+.enjoy-text{
+   position: absolute;
+    bottom: 30px;
+     left:20px;
+     color: rgb(234, 233, 235);
+     font-size: 20px;
+}
+
+
+.join{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+.last{
+    border: 1px solid red;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    
+}
+.last-left{
+    padding-left: 20px;
+}
+.last-logo{
+    padding-left: 30%;
+    display: flex;
+    gap: 30px;
+}
+.last-right{
+    margin-left: auto;
+}
